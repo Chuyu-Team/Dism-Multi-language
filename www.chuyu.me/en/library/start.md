@@ -9,7 +9,7 @@ Dism++ can be considered as a GUI frontend of DISM, but it does not rely on Dism
 
 
 ### Dism++ Features
-* Dism++ does not require any additional Dism component, such as the Windows ADK DISM components, making it compatible with a vareity of systems. Compared to Microsoft's Dism, the other solution requires 3 versions of the Windows ADK DISM components.
+* Dism++ does not require any additional Dism component, such as the Windows ADK DISM components, making it compatible with a variety of systems. Compared to Microsoft's Dism, the other solution requires 3 versions of the Windows ADK DISM components.
 * Dism++ is like an improved version of Dism. It provides a full graphical interface and supports almost all of Dism's functionalities and more. It can be used to manage updates, drivers, updates, features, Appx; toggle services and features; use Compact and WIMBoot; repair system...etc.
 * Dism++ provides full WIM support (including ESD patching, ESD to ISO, release partial ESD, and direct support for ISO). `Most importantly, when using the ESD to ISO conversion feature, Dism++ can decrypt from the internal storage without decrypting the data.`
 * Dism++ provides an open-ended clean-up and optimization features. Users can define their own Dism++ rules, creating their own tools for the system.
@@ -18,7 +18,7 @@ Dism++ can be considered as a GUI frontend of DISM, but it does not rely on Dism
 [ [QQ Group 200783396](http://shang.qq.com/wpa/qunwpa?idkey=07a04c095aee1e31f54b82ba98499a5b49aa10185f975946243ba68e0134a34e) ]
 
 ### Donate Dism++
-All donations go towards hosting; if enough people help out or donate enough, we may even be able to pay our rents. For sustaniability,  we recommend donating annually, roughly 20 RMB (~$4 USD) every time.
+All donations go towards hosting; if enough people help out or donate enough, we may even be able to pay our rents. For sustainability,  we recommend donating annually, roughly 20 RMB (~$4 USD) every time.
 
 `Reminder: Donation does not equate to paying for support. This software is developed out of self-interest. Feedbacks may not be processed immediately. Please do not donate to Dism++ for the sake of software support.`
 
@@ -57,7 +57,7 @@ Here are the all files about Dism++. You can delete those that you do not need. 
 |Config\Languages| Dism++ Language files. For English users, you could remove everything else but `en.zip`.
 |Config\Data.zip| Includes cleanup rules, ESD decrypt keys, etc. Please DO NOT delete this file.
 |Config\UpdateInfo.zip<br>Config\UpdateInfoBeta.zip| Provides update information of Dism++, used to check for new versions and used to avoid downgrade to an older version. It is recommended to keep this file; when the file is missing, it will be re-downloaded automatically.
-|Config\default.ui.zip| Contains UI configruation for Dism++.  Please DO NOT delete this file.
+|Config\default.ui.zip| Contains UI configuration for Dism++.  Please DO NOT delete this file.
 |Config\wsusscn2.cab| Windows Update database file, used to scan updates.  You can delete this file.
 |Config\include\Dism++.h| This file is only available in the beta version. The header file for C Script, missing this file can render C Script unusable. 
 |Config\amd64\CScript.dll|This file is only available in the beta version. The 64-bit parsing engine for C Script, missing this file can render C Script unusable.  You can delete this file when you using a 32-Bit OS.
