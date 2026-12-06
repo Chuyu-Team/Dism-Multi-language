@@ -16,7 +16,7 @@ As shown below, you may switch between various systems with the tabs above shoul
 After starting up the software, click `Disk Clean-up`, and you will see this interface. Next, select the items you wish to clean-up or remove; click `Scan` to estimate the amount of the space each item could potentially freeup. Alternatively, you may also click `CleanUp` for an immediate delete without an estimate. Ultimately, if you have a better idea for cleaning, click `Help - Feedback`, and submit your rules.
 
 <br>
->Warning: Risky items will be labeled organge. Additionally, removing some of the items may cause unwanted side-effects. Once a risky item is selected, an alert box will pop up to confirm clean-up. Please double check before proceeding!
+>Warning: Risky items will be labeled orange. Additionally, removing some of the items may cause unwanted side-effects. Once a risky item is selected, an alert box will pop up to confirm clean-up. Please double check before proceeding!
 
 ## System Backup
 As a saying goes, forewarned is forearmed. Now Dism++ can back up the current system to a WIM and ESD file without booting into Windows PE. Simply select the current system, and click `Recovery - System Backup` on the menu.
